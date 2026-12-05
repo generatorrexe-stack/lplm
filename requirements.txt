@@ -1,0 +1,4 @@
+yt-dlp
+rich
+PyQt6
+spotdl
